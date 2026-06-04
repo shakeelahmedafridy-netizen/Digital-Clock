@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Digital Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-btn">
+        <span class="icon">☀️</span> <span class="text">Light Mode</span>
+    </button>
+    
+    <div class="clock-container">
+        <div class="clock">
+            <div class="time-segment">
+                <span id="hours" class="time-value">00</span>
+                <span class="time-label">HOURS</span>
+            </div>
+            <div class="colon">:</div>
+            <div class="time-segment">
+                <span id="minutes" class="time-value">00</span>
+                <span class="time-label">MINUTES</span>
+            </div>
+            <div class="colon">:</div>
+            <div class="time-segment">
+                <span id="seconds" class="time-value">00</span>
+                <span class="time-label">SECONDS</span>
+            </div>
+            <div class="ampm-segment">
+                <span id="ampm">AM</span>
+            </div>
+        </div>
+        <div class="date-container">
+            <span id="day-name">Monday</span>, <span id="month-name">January</span> <span id="day-num">01</span>, <span id="year">2026</span>
+        </div>
+    </div>
+
+    <div class="developer-info">
+        Developed by <span class="dev-name">Shakeel Ahmed</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
